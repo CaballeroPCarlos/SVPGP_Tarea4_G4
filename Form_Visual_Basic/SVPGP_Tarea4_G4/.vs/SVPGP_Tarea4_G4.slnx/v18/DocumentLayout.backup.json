@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Ccarlos20\\Universidad\\9) Ciclo VIII\\1) Software V\\Semana 9\\Grupo_4_T4\\Form_Visual_Basic\\SVPGP_Tarea4_G4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CCAECC2-57CF-45D7-A822-D4BA737BAE3B}|SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4.vbproj|d:\\ccarlos20\\universidad\\9) ciclo viii\\1) software v\\semana 9\\grupo_4_t4\\form_visual_basic\\svpgp_tarea4_g4\\svpgp_tarea4_g4\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{5CCAECC2-57CF-45D7-A822-D4BA737BAE3B}|SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4.vbproj|solutionrelative:svpgp_tarea4_g4\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CCAECC2-57CF-45D7-A822-D4BA737BAE3B}|SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4.vbproj|d:\\ccarlos20\\universidad\\9) ciclo viii\\1) software v\\semana 9\\grupo_4_t4\\form_visual_basic\\svpgp_tarea4_g4\\svpgp_tarea4_g4\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{5CCAECC2-57CF-45D7-A822-D4BA737BAE3B}|SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4.vbproj|solutionrelative:svpgp_tarea4_g4\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "D:\\Ccarlos20\\Universidad\\9) Ciclo VIII\\1) Software V\\Semana 9\\Grupo_4_T4\\Form_Visual_Basic\\SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4\\Form1.vb",
+              "RelativeDocumentMoniker": "SVPGP_Tarea4_G4\\Form1.vb",
+              "ToolTip": "D:\\Ccarlos20\\Universidad\\9) Ciclo VIII\\1) Software V\\Semana 9\\Grupo_4_T4\\Form_Visual_Basic\\SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4\\Form1.vb*",
+              "RelativeToolTip": "SVPGP_Tarea4_G4\\Form1.vb*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-19T08:12:07.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Ccarlos20\\Universidad\\9) Ciclo VIII\\1) Software V\\Semana 9\\Grupo_4_T4\\Form_Visual_Basic\\SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4\\Form1.vb",
+              "RelativeDocumentMoniker": "SVPGP_Tarea4_G4\\Form1.vb",
+              "ToolTip": "D:\\Ccarlos20\\Universidad\\9) Ciclo VIII\\1) Software V\\Semana 9\\Grupo_4_T4\\Form_Visual_Basic\\SVPGP_Tarea4_G4\\SVPGP_Tarea4_G4\\Form1.vb [Dise\u00F1o]*",
+              "RelativeToolTip": "SVPGP_Tarea4_G4\\Form1.vb [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-19T06:31:32.333Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\bin\Debug\SVPGP_Tarea4_G4.exe.config
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\bin\Debug\SVPGP_Tarea4_G4.exe
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\bin\Debug\SVPGP_Tarea4_G4.pdb
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\bin\Debug\SVPGP_Tarea4_G4.xml
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.vbproj.AssemblyReference.cache
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.Form1.resources
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.Resources.resources
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.vbproj.GenerateResource.cache
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.vbproj.CoreCompileInputs.cache
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.exe
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.xml
+D:\Ccarlos20\Universidad\9) Ciclo VIII\1) Software V\Semana 9\Grupo_4_T4\Form_Visual_Basic\SVPGP_Tarea4_G4\SVPGP_Tarea4_G4\obj\Debug\SVPGP_Tarea4_G4.pdb
